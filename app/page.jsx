@@ -12,6 +12,7 @@ import CategoryNav from '@/components/CategoryNav';
 export default function HomePage() {
   return (
     <>
+      <h1 className="sr-only">Pizza Hub Lahore — pizza delivery and takeaway, open every day from 2 PM till 3 AM</h1>
       <Hero />
 
       <div className="mx-auto max-w-[1440px] px-4 md:px-16">

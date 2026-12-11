@@ -2,7 +2,11 @@ import PageHero from '@/components/PageHero';
 import FeedbackForm from '@/components/FeedbackForm';
 import { SITE } from '@/lib/data';
 
-export const metadata = { title: 'Contact', description: 'Contact Pizza Hub Lahore on WhatsApp, phone or email. Complaints and feedback welcome.' };
+export const metadata = {
+  title: 'Contact Pizza Hub Lahore',
+  description: 'Contact Pizza Hub Lahore on WhatsApp +92 320 6000059, phone or email. Kacha Jail Rd, near Shanghai Bridge, Lahore. Orders, complaints and feedback.',
+  alternates: { canonical: '/contact/' },
+};
 
 export default function ContactPage() {
   const tiles = [

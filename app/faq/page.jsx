@@ -1,11 +1,18 @@
 import { Breadcrumb } from '@/components/ui';
 import { FAQ, SITE } from '@/lib/data';
+import { JsonLd, faqJsonLd, breadcrumbJsonLd } from '@/lib/seo';
 
-export const metadata = { title: 'FAQ', description: 'Answers about Pizza Hub opening hours, delivery, payment and WhatsApp ordering.' };
+export const metadata = {
+  title: 'FAQ — Hours, Delivery & Payment',
+  description: 'Pizza Hub Lahore FAQ: open every day 2 PM – 3 AM, delivery across Lahore in 35–45 minutes, cash on delivery, JazzCash and EasyPaisa, ordering on WhatsApp.',
+  alternates: { canonical: '/faq/' },
+};
 
 export default function FaqPage() {
   return (
     <div className="mx-auto grid max-w-[1440px] gap-8 px-4 py-8 md:grid-cols-[400px_1fr] md:gap-16 md:px-16 md:py-20">
+      <JsonLd data={faqJsonLd()} />
+      <JsonLd data={breadcrumbJsonLd([['Home', '/'], ['FAQ', '/faq/']])} />
       <div className="flex flex-col gap-4">
         <Breadcrumb items={[{ label: 'Home', href: '/' }, { label: 'FAQ' }]} />
         <span className="w-fit rounded-full bg-brand px-3 py-1 text-xs font-bold text-white">HELP CENTRE</span>

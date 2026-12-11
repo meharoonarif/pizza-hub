@@ -3,7 +3,11 @@ import ProductImage from '@/components/ProductImage';
 import { Breadcrumb } from '@/components/ui';
 import { BRANCHES, MENU, SHOW_BRANCHES, getItem } from '@/lib/data';
 
-export const metadata = { title: 'About Us', description: 'Pizza Hub — born in Lahore, baked for late nights.' };
+export const metadata = {
+  title: 'About Pizza Hub Lahore',
+  description: 'Pizza Hub was born in Lahore and bakes hand-stretched pizzas fresh every day from 2 PM till 3 AM, near Shanghai Bridge on Kacha Jail Road.',
+  alternates: { canonical: '/about/' },
+};
 
 export default function AboutPage() {
   const stats = [

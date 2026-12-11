@@ -3,7 +3,13 @@ import PageHero from '@/components/PageHero';
 import DealCard from '@/components/DealCard';
 import { DEALS, SHOW_DEALS } from '@/lib/data';
 
-export const metadata = { title: 'Deals', description: 'Pizza Hub deals — bundle your favourites and save. Open till 3 AM.' };
+export const metadata = {
+  title: 'Deals',
+  description: 'Pizza Hub deals — bundle your favourites and save. Open till 3 AM.',
+  alternates: { canonical: '/deals/' },
+  // Hidden from Google while deals are switched off (SHOW_DEALS in lib/data.js).
+  ...(SHOW_DEALS ? {} : { robots: { index: false, follow: true } }),
+};
 
 export default function DealsPage() {
   return (
