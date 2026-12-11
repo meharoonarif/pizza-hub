@@ -21,7 +21,7 @@ export default function StatusBar() {
       {state.open ? (
         <span>We’re open · Late-night delivery across Lahore till 3 AM</span>
       ) : (
-        <span>We’re closed right now · opens at 2 PM (in {formatCountdown(state.wait)}) · you can still schedule an order</span>
+        <span>We’re closed right now · opens at 2 PM (in {formatCountdown(state.wait)}) · order on WhatsApp once we open</span>
       )}
     </div>
   );
